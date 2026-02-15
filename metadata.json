@@ -1,0 +1,7 @@
+{
+  "name": "Presentor AI",
+  "description": "A sophisticated AI-powered presentation tool that transforms raw data into a narrated video experience with intelligent pauses and dynamic labels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
